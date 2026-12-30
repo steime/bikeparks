@@ -39,7 +39,7 @@ jobs:
           git diff --cached --quiet || git commit -m "Öffnungszeiten vom $(date +%F)"
           git push
       - name: Seite zusammenstellen
-        run: mkdir _site && cp -r index.html style.css app.js status.js data vendor _site/
+        run: mkdir _site && cp -r index.html style.css app.js status.js data vendor img _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           name: seite-${{ github.run_attempt }} # eigener Name, damit ein Neustart des Laufs klappt

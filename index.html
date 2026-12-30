@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bikeparks Schweiz: Was ist offen?</title>
 <meta name="description" content="Karte der Schweizer Bikeparks mit den aktuell geltenden Öffnungszeiten.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231d7f43'/><g fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9.5' cy='19' r='4'/><circle cx='22.5' cy='19' r='4'/><path d='M9.5 19l4-7h6l3 7M13.5 12l3.500 7h-7.500M16.500 19l3-7M18.500 9.500h2.500'/></g></svg>">
+<link rel="icon" type="image/png" href="img/icon-48.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,6 +15,7 @@
 
 <div class="suche">
   <label class="nur-vorlesen" for="feld">Bikepark suchen</label>
+  <img class="logo" src="img/logo.png" alt="CC Bikers" width="22" height="32">
   <input id="feld" type="search" placeholder="Bikepark, Ort oder Kanton suchen" autocomplete="off"
          role="combobox" aria-expanded="false" aria-controls="treffer">
   <ul id="treffer" role="listbox" hidden></ul>
