@@ -21,11 +21,12 @@
   <ul id="treffer" role="listbox" hidden></ul>
 </div>
 
-<ul class="legende" aria-label="Legende">
-  <li><i class="punkt gruen"></i>Jetzt offen</li>
-  <li><i class="punkt orange"></i>Heute offen, gerade zu</li>
-  <li><i class="punkt rot"></i>Heute zu</li>
-  <li><i class="punkt grau"></i>Keine genauen Angaben</li>
+<ul class="legende" aria-label="Nach Status filtern">
+  <li><button type="button" data-farbe="gruen" aria-pressed="false"><i class="punkt gruen"></i>Jetzt offen<b></b></button></li>
+  <li><button type="button" data-farbe="orange" aria-pressed="false"><i class="punkt orange"></i>Heute offen, gerade zu<b></b></button></li>
+  <li><button type="button" data-farbe="rot" aria-pressed="false"><i class="punkt rot"></i>Heute zu<b></b></button></li>
+  <li><button type="button" data-farbe="grau" aria-pressed="false"><i class="punkt grau"></i>Keine genauen Angaben<b></b></button></li>
+  <li><button type="button" id="alle" hidden>Alle anzeigen</button></li>
 </ul>
 
 <dialog id="modal" aria-labelledby="m-name">

@@ -15,16 +15,23 @@ async function holen(url, binaer) {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return binaer ? Buffer.from(await r.arrayBuffer()) : await r.text();
     } catch (e) {
-      if (versuch === 3) throw e;
+      if (versuch === 3 || /HTTP 404/.test(e.message)) throw e;
       await new Promise(f => setTimeout(f, 5000 * versuch));
     }
   }
 }
 
+// Mehrere Adressen möglich: die erste erreichbare gilt (z. B. neues Jahr, sonst altes).
+async function erste(adressen, binaer) {
+  for (const [i, u] of adressen.entries()) {
+    try { return await holen(u, binaer); } catch (e) { if (i === adressen.length - 1) throw e; }
+  }
+}
+
 const pdfText = pdf => execFileSync('pdftotext', ['-layout', '-', '-'], { input: pdf, encoding: 'utf8' });
 
-export function pruefen({ perioden = [], geschlossen = [] }) {
-  if (!perioden.length && !geschlossen.length) throw new Error('keine Betriebszeiten gefunden');
+export function pruefen({ perioden = [], geschlossen = [], unbekannt }) {
+  if (!unbekannt && !perioden.length && !geschlossen.length) throw new Error('keine Betriebszeiten gefunden');
   for (const p of [...perioden, ...geschlossen]) {
     if (p.von && !(p.von <= p.bis)) throw new Error(`Zeitraum verdreht: ${p.von} bis ${p.bis}`);
     if (p.von && Math.abs(+p.von.slice(0, 4) - +heute.slice(0, 4)) > 1) throw new Error(`Jahr unplausibel: ${p.von}`);
@@ -35,10 +42,12 @@ export function pruefen({ perioden = [], geschlossen = [] }) {
 async function park(p, alt) {
   const { id, name, ort, kanton, lat, lon, url, quelle } = p;
   const basis = { id, name, ort, kanton, lat, lon, url, quelle };
+  if (p.fest) return { ...basis, manuell: true, geschlossen: [], perioden: [], ...p.fest };
   try {
     let inhalt;
     if (p.abrufe) inhalt = await Promise.all(p.abrufe(heute).map(u => holen(u)));
     else if (p.folge) inhalt = await holen(p.folge(await holen(quelle)), p.pdf);
+    else if (typeof p.abruf === 'function') inhalt = await erste(p.abruf(heute), p.pdf);
     else inhalt = await holen(p.abruf || quelle);
     if (p.pdf) inhalt = pdfText(inhalt);
     const neu = p.lesen(inhalt, heute);

@@ -7,7 +7,7 @@ const jetzt = () => (isNaN(probe) ? new Date() : probe);
 const $ = id => document.getElementById(id);
 const BIKE = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="20" r="5"/><circle cx="24" cy="20" r="5"/><path d="M8 20l5-9h7l4 9M13 11l4 9H8M17 20l3-9-1-3h3M11 9h4"/></svg>';
 
-const G = innerWidth < 500 ? 30 : 40; // Markergrösse
+const G = innerWidth < 500 ? 26 : 40; // Markergrösse
 
 const karte = L.map('karte', { zoomControl: false, zoomSnap: .25 });
 L.control.zoom({ position: 'topright' }).addTo(karte);
@@ -18,6 +18,7 @@ karte.fitBounds([[45.85, 6.05], [47.75, 10.4]]);
 
 let parks = [];
 const marker = new Map();
+const filter = new Set(), knoepfe = document.querySelectorAll('.legende [data-farbe]');
 
 function icon(farbe) {
   return L.divIcon({ className: `marker ${farbe}`, html: `<span>${BIKE}</span>`, iconSize: [G, G], iconAnchor: [G / 2, G / 2] });
@@ -27,9 +28,25 @@ function faerben() {
   for (const p of parks) {
     const s = status(p, jetzt()), m = marker.get(p.id);
     if (m.farbe !== s.farbe) { m.setIcon(icon(s.farbe)); m.farbe = s.farbe; }
+    // Ohne Auswahl sind alle sichtbar.
+    const sichtbar = !filter.size || filter.has(s.farbe);
+    if (sichtbar !== karte.hasLayer(m)) sichtbar ? m.addTo(karte) : m.remove();
     m.getElement()?.setAttribute('aria-label', `${p.name}: ${s.titel}`);
   }
+  for (const k of knoepfe) {
+    k.setAttribute('aria-pressed', filter.has(k.dataset.farbe));
+    k.lastChild.textContent = parks.filter(p => marker.get(p.id).farbe === k.dataset.farbe).length;
+  }
+  $('alle').hidden = !filter.size;
+  $('alle').closest('ul').classList.toggle('aktiv', filter.size > 0);
 }
+
+// Filter nach Status, mehrere Farben sind gleichzeitig möglich.
+for (const k of knoepfe) k.onclick = () => {
+  if (!filter.delete(k.dataset.farbe)) filter.add(k.dataset.farbe);
+  faerben();
+};
+$('alle').onclick = () => { filter.clear(); faerben(); knoepfe[0].focus(); };
 
 function oeffnen(p) {
   const s = status(p, jetzt());
@@ -66,7 +83,7 @@ function oeffnen(p) {
   if (p.stand) {
     const heute = schweizerZeit().datum;
     const alt = (Date.parse(heute) - Date.parse(p.stand)) / 864e5 > 2;
-    st.append(alt ? `Letzter erfolgreicher Abruf: ${datumText(p.stand)}. ` : `Stand: ${datumText(p.stand)}. `);
+    st.append(p.manuell ? `Von Hand erfasst am ${datumText(p.stand)}. ` : alt ? `Letzter erfolgreicher Abruf: ${datumText(p.stand)}. ` : `Stand: ${datumText(p.stand)}. `);
   }
   const q = document.createElement('a');
   q.href = p.quelle; q.target = '_blank'; q.rel = 'noopener'; q.textContent = 'Quelle';
@@ -109,6 +126,8 @@ function suchen() {
 }
 function waehlen(p) {
   zeigen(false); feld.blur(); feld.value = '';
+  // Die Suche findet alle Parks. Blendet der Filter den gewählten aus, wird er aufgehoben.
+  if (filter.size && !filter.has(marker.get(p.id).farbe)) { filter.clear(); faerben(); }
   karte.setView([p.lat, p.lon], Math.max(karte.getZoom(), 11));
   oeffnen(p);
 }

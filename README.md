@@ -27,4 +27,4 @@ Mit `?zeit=2027-07-10T10:00` in der Adresse zeigt die Karte einen anderen Zeitpu
 
 ## Park hinzufügen
 
-Einen Eintrag in `scripts/parks.mjs` ergänzen: Name, Ort, Koordinaten, Quelle und eine Funktion `lesen`, die daraus Zeiträume macht.
+Einen Eintrag in `scripts/parks.mjs` ergänzen: Name, Ort, Koordinaten, Quelle und eine Funktion `lesen`, die daraus Zeiträume macht. Lässt eine Webseite keine automatischen Abrufe zu, stehen die Angaben unter `fest` mit dem Datum der Erfassung (`stand`) und müssen von Hand gepflegt werden.
