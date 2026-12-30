@@ -1590,6 +1590,7 @@
    "url": "https://www.nendaz.ch/",
    "quelle": "https://www.loisirs.ch/activite/flowtrail-de-tracouet-vs/",
    "stand": "2026-12-30",
+   "hinweis": "Zeiten der Gondelbahn. Ausserhalb davon ist der Trail geschlossen.",
    "perioden": [
     {
      "von": "2026-06-27",
@@ -1602,8 +1603,7 @@
      ]
     }
    ],
-   "geschlossen": [],
-   "hinweis": "Zeiten der Gondelbahn. Ausserhalb davon ist der Trail geschlossen."
+   "geschlossen": []
   },
   {
    "id": "anzere",
