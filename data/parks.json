@@ -986,6 +986,134 @@
      "bis": "2027-01-30"
     }
    ]
+  },
+  {
+   "id": "gurten",
+   "name": "Gurtentrail",
+   "ort": "Wabern bei Bern",
+   "kanton": "Bern",
+   "lat": 46.9195,
+   "lon": 7.444,
+   "url": "https://www.gurtenpark.ch/de-ch/freizeit/downhill-trail",
+   "quelle": "https://www.gurtenpark.ch/en/leisure/mountainbike",
+   "stand": "2026-12-30",
+   "hinweis": "Hochfahren mit der Gurtenbahn. Sonntags von 11 bis 16 Uhr kann der Biketransport eingeschränkt sein.",
+   "perioden": [
+    {
+     "zeiten": [
+      [
+       "07:00",
+       "21:30"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "biel",
+   "name": "BielTrail",
+   "ort": "Magglingen–Biel",
+   "kanton": "Bern",
+   "lat": 47.1382,
+   "lon": 7.2246,
+   "url": "https://www.trailnet.ch/de/trails/biel-trail",
+   "quelle": "https://www.trailnet.ch/de/trails/biel-trail",
+   "stand": "2026-12-30",
+   "hinweis": "Offen bei Tageslicht, angezeigt sind Sonnenauf- und -untergang. Hochfahren mit der Magglingenbahn, Fahrplan und Revisionen unter vb-tpb.ch. Kurzfristige Sperrungen erscheinen hier nicht.",
+   "perioden": [
+    {
+     "tageslicht": true
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "weissenstein",
+   "name": "Bike Trail Weissenstein",
+   "ort": "Oberdorf",
+   "kanton": "Solothurn",
+   "lat": 47.251,
+   "lon": 7.509,
+   "url": "https://www.seilbahn-weissenstein.ch/Biketrail.html",
+   "quelle": "https://www.seilbahn-weissenstein.ch/index.html",
+   "stand": "2026-12-30",
+   "hinweis": "Der Trail ist nur während der Betriebszeiten der Seilbahn offen.",
+   "gesperrt": true,
+   "perioden": [
+    {
+     "von": "2026-05-01",
+     "bis": "2026-11-01",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:30"
+      ]
+     ]
+    },
+    {
+     "von": "2026-05-01",
+     "bis": "2026-11-01",
+     "tage": [
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:45"
+      ]
+     ]
+    },
+    {
+     "von": "2026-11-02",
+     "bis": "2027-04-30",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "von": "2026-11-02",
+     "bis": "2027-04-30",
+     "tage": [
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:45"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": [
+    {
+     "von": "2027-03-01",
+     "bis": "2027-03-25"
+    },
+    {
+     "von": "2027-11-22",
+     "bis": "2027-12-03"
+    }
+   ]
   }
  ]
 }

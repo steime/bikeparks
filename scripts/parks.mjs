@@ -257,6 +257,50 @@ export const PARKS = [
       };
     },
   },
+  {
+    id: 'gurten', name: 'Gurtentrail', ort: 'Wabern bei Bern', kanton: 'Bern', lat: 46.9195, lon: 7.4440,
+    url: 'https://www.gurtenpark.ch/de-ch/freizeit/downhill-trail',
+    quelle: 'https://www.gurtenpark.ch/en/leisure/mountainbike',
+    lesen(html) {
+      const t = text(html);
+      const m = muss(t.match(/Opening hours\s*all year round\s*daily, (.*)/), 'Öffnungszeiten');
+      const lage = muss(t.match(/Bike Trail\s*(Open|Closed)/), 'Status Bike Trail')[1];
+      return {
+        perioden: [{ zeiten: zeiten(m[1]) }], gesperrt: lage === 'Closed',
+        hinweis: 'Hochfahren mit der Gurtenbahn. Sonntags von 11 bis 16 Uhr kann der Biketransport eingeschränkt sein.',
+      };
+    },
+  },
+  {
+    id: 'biel', name: 'BielTrail', ort: 'Magglingen–Biel', kanton: 'Bern', lat: 47.1382, lon: 7.2246,
+    url: 'https://www.trailnet.ch/de/trails/biel-trail',
+    quelle: 'https://www.trailnet.ch/de/trails/biel-trail',
+    lesen(html) {
+      muss(/täglich befahrbar bei Tagess?licht/i.test(text(html)), 'Tageslicht-Regel');
+      return {
+        perioden: [{ tageslicht: true }],
+        hinweis: 'Offen bei Tageslicht, angezeigt sind Sonnenauf- und -untergang. Hochfahren mit der Magglingenbahn, Fahrplan und Revisionen unter vb-tpb.ch. Kurzfristige Sperrungen erscheinen hier nicht.',
+      };
+    },
+  },
+  {
+    id: 'weissenstein', name: 'Bike Trail Weissenstein', ort: 'Oberdorf', kanton: 'Solothurn', lat: 47.2510, lon: 7.5090,
+    url: 'https://www.seilbahn-weissenstein.ch/Biketrail.html',
+    quelle: 'https://www.seilbahn-weissenstein.ch/index.html',
+    lesen(html) {
+      const t = text(html);
+      const lage = muss(t.match(/BIKE TRAIL:\s*(OFFEN|GESCHLOSSEN)/i), 'Status Bike Trail')[1];
+      const tag = (s, jahr) => { const [d, m, j] = s.split('.'); return `20${j || jahr}-${m}-${d}`; };
+      const perioden = [];
+      for (const [, von, bis, werktag, sonntag] of jeder(t, /^Fahrplan .*?(\d\d\.\d\d\.(?:\d\d)?) - (\d\d\.\d\d\.\d\d)\b.*\nMontag - Samstag (.*)\nSonn- und Feiertage (.*)/gm)) {
+        const s = { von: tag(von, bis.slice(-2)), bis: tag(bis) };
+        perioden.push({ ...s, tage: [1, 2, 3, 4, 5, 6], zeiten: zeiten(werktag) }, { ...s, tage: [0], zeiten: zeiten(sonntag) });
+      }
+      muss(perioden.length, 'Fahrplan');
+      const geschlossen = jeder(t, /Revision [^\n]*\s+vom (\d\d\.\d\d\.) - (\d\d\.\d\d\.)20(\d\d)/g).map(([, a, b, j]) => ({ von: tag(a, j), bis: tag(b, j) }));
+      return { perioden, geschlossen, gesperrt: /geschl/i.test(lage), hinweis: 'Der Trail ist nur während der Betriebszeiten der Seilbahn offen.' };
+    },
+  },
 ];
 
 // "3. April (Karfreitag), 14. / 15. Mai (Auffahrt)"

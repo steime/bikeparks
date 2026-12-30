@@ -2,7 +2,7 @@ name: Öffnungszeiten aktualisieren und veröffentlichen
 
 on:
   schedule:
-    - cron: '17 3 * * *' # täglich, 4:17 Uhr (Winter) oder 5:17 Uhr (Sommer)
+    - cron: '17 7 * * *' # täglich, 8:17 Uhr (Winter) oder 9:17 Uhr (Sommer), weil einige Betreiber ihren Tagesstatus um 8 Uhr melden
   push:
     branches: [main]
   workflow_dispatch:

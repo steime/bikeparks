@@ -47,11 +47,11 @@ async function park(p, alt) {
     const erstes = neu.perioden.map(x => x.von).filter(Boolean).sort()[0];
     const rest = erstes ? (alt?.perioden || []).filter(x => x.bis >= heute && x.von?.slice(0, 4) < erstes.slice(0, 4)) : [];
     console.log(`ok      ${id}: ${neu.perioden.length} Perioden`);
-    return { ...basis, stand: heute, ...(neu.hinweis && { hinweis: neu.hinweis }), perioden: [...rest, ...neu.perioden], geschlossen: neu.geschlossen || [] };
+    return { ...basis, stand: heute, ...(neu.hinweis && { hinweis: neu.hinweis }), ...(neu.gesperrt && { gesperrt: true }), perioden: [...rest, ...neu.perioden], geschlossen: neu.geschlossen || [] };
   } catch (e) {
     console.log(`::warning::${id}: ${e.message}. Letzter Stand bleibt: ${alt?.stand || 'keiner'}`);
-    const { stand = null, hinweis, perioden = [], geschlossen = [] } = alt || {};
-    return { ...basis, stand, ...(hinweis && { hinweis }), perioden, geschlossen };
+    const { stand = null, hinweis, gesperrt, perioden = [], geschlossen = [] } = alt || {};
+    return { ...basis, stand, ...(hinweis && { hinweis }), ...(gesperrt && { gesperrt }), perioden, geschlossen };
   }
 }
 

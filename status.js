@@ -29,12 +29,25 @@ function zusammenfassen(zeiten) {
   return out;
 }
 
+// Sonnenauf- und -untergang in Schweizer Zeit, auf wenige Minuten genau.
+export function tageslicht(d, lat, lon) {
+  const rad = Math.PI / 180, mittag = Date.parse(d + 'T12:00:00Z');
+  const n = mittag / 864e5 - 10957.5 - lon / 360; // Tage seit 1.1.2000, 12 Uhr
+  const g = (357.5291 + .98560028 * n) * rad;
+  const l = (280.4665 + .98564736 * n + 1.9148 * Math.sin(g) + .02 * Math.sin(2 * g)) * rad;
+  const dekl = Math.asin(Math.sin(l) * Math.sin(23.44 * rad));
+  const gleichung = .0053 * Math.sin(g) - .0069 * Math.sin(2 * l);
+  const bogen = Math.acos((Math.sin(-.833 * rad) - Math.sin(lat * rad) * Math.sin(dekl)) / (Math.cos(lat * rad) * Math.cos(dekl))) / rad / 360;
+  const hoch = mittag + (gleichung - lon / 360) * 864e5;
+  return [hoch - bogen * 864e5, hoch + bogen * 864e5].map(t => schweizerZeit(new Date(t)).zeit);
+}
+
 // null = zu, [] = offen aber Zeiten unbekannt
 export function zeitenAm(park, d) {
   if ((park.geschlossen || []).some(g => g.von <= d && d <= g.bis)) return null;
   const p = (park.perioden || []).filter(x => amTag(x, d));
   if (!p.length) return null;
-  return zusammenfassen(p.flatMap(x => x.zeiten || []));
+  return zusammenfassen(p.flatMap(x => (x.tageslicht ? [tageslicht(d, park.lat, park.lon)] : x.zeiten || [])));
 }
 
 export const istUngefaehr = (park, d) => (park.perioden || []).some(p => p.ungefaehr && amTag(p, d));
@@ -57,6 +70,9 @@ export function status(park, now = new Date()) {
     return zu ? { farbe: 'rot', titel: 'Saisonpause', heute: null, next: null }
       : { farbe: 'grau', titel: 'Keine verlässlichen Angaben', heute: null };
   }
+
+  // Der Betreiber meldet den Trail als geschlossen, das geht dem Fahrplan vor.
+  if (park.gesperrt) return { farbe: 'rot', titel: 'Trail geschlossen', heute: null, next: null };
 
   const heute = zeitenAm(park, datum);
   if (heute && !heute.length) return { farbe: 'grau', titel: perioden.some(p => p.ungefaehr) ? 'Saison läuft, Zeiten unbekannt' : 'Heute offen, Uhrzeiten unbekannt', heute };

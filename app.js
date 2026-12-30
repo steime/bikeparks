@@ -41,7 +41,7 @@ function oeffnen(p) {
   const tab = $('m-woche');
   tab.replaceChildren();
   const zeilen = woche(p, jetzt());
-  const inBetrieb = zeilen.some(z => z.text !== 'geschlossen');
+  const inBetrieb = !p.gesperrt && zeilen.some(z => z.text !== 'geschlossen');
   if (inBetrieb) {
     for (const z of zeilen) {
       const tr = tab.insertRow();
@@ -52,9 +52,10 @@ function oeffnen(p) {
     }
   }
   const hinweise = [];
-  if (!inBetrieb && s.next) hinweise.push(istUngefaehr(p, s.next)
+  if (!inBetrieb && s.next && !p.gesperrt) hinweise.push(istUngefaehr(p, s.next)
     ? `Öffnet voraussichtlich wieder im ${new Date(s.next).toLocaleDateString('de-CH', { month: 'long', year: 'numeric' })}.`
     : `Öffnet voraussichtlich wieder am ${datumText(s.next)}.`);
+  else if (p.gesperrt) hinweise.push('Der Betreiber meldet den Trail als geschlossen. Wann er wieder öffnet, ist nicht bekannt.');
   else if (s.farbe === 'rot' && !s.next) hinweise.push('Der Start der nächsten Saison ist noch nicht bekannt.');
   if (p.hinweis && (inBetrieb || s.farbe === 'grau')) hinweise.push(p.hinweis);
   $('m-hinweis').textContent = hinweise.join(' ');
@@ -134,7 +135,7 @@ try {
     m.on('click', () => oeffnen(p));
     marker.set(p.id, m);
   }
-  karte.fitBounds(parks.map(p => [p.lat, p.lon]), { padding: [G, G] });
+  karte.fitBounds(parks.map(p => [p.lat, p.lon]), { paddingTopLeft: [G, 80], paddingBottomRight: [G, 150] });
   faerben();
   setInterval(faerben, 60_000);
 } catch (e) {

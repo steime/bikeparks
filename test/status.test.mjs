@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { status, woche, zeitenAm } from '../status.js';
+import { status, woche, zeitenAm, tageslicht } from '../status.js';
 import { spanne, zeiten, uhr, jahrPassend } from '../scripts/lesen.mjs';
 
 const z = [['09:00', '17:00']];
@@ -45,4 +45,14 @@ test('Daten und Uhrzeiten lesen', () => {
   assert.deepEqual(zeiten('08:30-16:00,16:30T'), [['08:30', '16:00']]);
   assert.equal(uhr('12:15 p.m.'), '12:15');
   assert.equal(jahrPassend(['September 26'], 2027), 2026);
+});
+test('Tageslicht und gemeldete Sperrung', () => {
+  const min = s => +s.slice(0, 2) * 60 + +s.slice(3);
+  const nah = (ist, soll) => ist.forEach((s, i) => assert.ok(Math.abs(min(s) - min(soll[i])) <= 6, `${s} statt ${soll[i]}`));
+  nah(tageslicht('2027-06-21', 46.95, 7.45), ['05:35', '21:29']); // Bern
+  nah(tageslicht('2027-12-21', 46.95, 7.45), ['08:13', '16:42']);
+  const p = { lat: 46.95, lon: 7.45, perioden: [{ tageslicht: true }] };
+  assert.equal(am(p, '2027-12-21T11:00Z'), 'gruen');
+  assert.equal(am(p, '2027-12-21T16:30Z'), 'orange');
+  assert.equal(am({ ...p, gesperrt: true }, '2027-12-21T11:00Z'), 'rot');
 });
