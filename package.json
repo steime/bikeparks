@@ -1,0 +1,10 @@
+{
+  "name": "bikeparks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "npx --yes serve ."
+  }
+}

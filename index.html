@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bikeparks Schweiz: Was ist offen?</title>
+<meta name="description" content="Karte der Schweizer Bikeparks mit den aktuell geltenden Öffnungszeiten.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231d7f43'/><g fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='9.5' cy='19' r='4'/><circle cx='22.5' cy='19' r='4'/><path d='M9.5 19l4-7h6l3 7M13.5 12l3.500 7h-7.500M16.500 19l3-7M18.500 9.500h2.500'/></g></svg>">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="karte" aria-label="Karte der Bikeparks"></div>
+
+<div class="suche">
+  <label class="nur-vorlesen" for="feld">Bikepark suchen</label>
+  <input id="feld" type="search" placeholder="Bikepark, Ort oder Kanton suchen" autocomplete="off"
+         role="combobox" aria-expanded="false" aria-controls="treffer">
+  <ul id="treffer" role="listbox" hidden></ul>
+</div>
+
+<ul class="legende" aria-label="Legende">
+  <li><i class="punkt gruen"></i>Jetzt offen</li>
+  <li><i class="punkt orange"></i>Heute offen, gerade zu</li>
+  <li><i class="punkt rot"></i>Heute zu</li>
+  <li><i class="punkt grau"></i>Keine genauen Angaben</li>
+</ul>
+
+<dialog id="modal" aria-labelledby="m-name">
+  <button class="zu" aria-label="Schliessen">×</button>
+  <h2 id="m-name"></h2>
+  <p id="m-ort"></p>
+  <p id="m-status"></p>
+  <table id="m-woche"></table>
+  <p id="m-hinweis"></p>
+  <a id="m-link" class="knopf" target="_blank" rel="noopener">Zur Webseite</a>
+  <p id="m-stand"></p>
+</dialog>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

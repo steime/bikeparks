@@ -1,0 +1,991 @@
+{
+ "abgerufen": "2026-12-30",
+ "parks": [
+  {
+   "id": "lenzerheide",
+   "name": "Bike Kingdom Park",
+   "ort": "Lenzerheide",
+   "kanton": "Graubünden",
+   "lat": 46.7455,
+   "lon": 9.5565,
+   "url": "https://www.bikekingdom.ch/de/Bikeparks/Bike-Kingdom-Park",
+   "quelle": "https://www.bikekingdom.ch/de/Bergbahnen/Betriebszeiten",
+   "stand": "2026-12-30",
+   "perioden": [
+    {
+     "von": "2027-05-14",
+     "bis": "2027-05-17",
+     "tage": [
+      1,
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-05-21",
+     "bis": "2027-05-23",
+     "tage": [
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-05-27",
+     "bis": "2027-05-30",
+     "tage": [
+      4,
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-04",
+     "bis": "2027-07-02",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-07-03",
+     "bis": "2027-08-14",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "19:30"
+      ]
+     ]
+    },
+    {
+     "von": "2027-08-15",
+     "bis": "2027-10-24",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "chur",
+   "name": "Alpenbikepark Chur",
+   "ort": "Chur",
+   "kanton": "Graubünden",
+   "lat": 46.8465,
+   "lon": 9.5265,
+   "url": "https://www.alpenbikepark.ch/",
+   "quelle": "https://www.churbergbahnen.ch/de/Bergbahnen/Betriebszeiten-Tarife",
+   "stand": "2026-12-30",
+   "hinweis": "Je nach Schnee und Wetter öffnen die Trails später als die Bahn.",
+   "perioden": [
+    {
+     "von": "2026-05-02",
+     "bis": "2026-05-31",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-04-03"
+     ],
+     "von": "2026-04-03",
+     "bis": "2026-04-03",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-04-03"
+     ],
+     "von": "2026-04-03",
+     "bis": "2026-04-03",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-04-06"
+     ],
+     "von": "2026-04-06",
+     "bis": "2026-04-06",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-04-06"
+     ],
+     "von": "2026-04-06",
+     "bis": "2026-04-06",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-05-14"
+     ],
+     "von": "2026-05-14",
+     "bis": "2026-05-14",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-05-14"
+     ],
+     "von": "2026-05-14",
+     "bis": "2026-05-14",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-05-15"
+     ],
+     "von": "2026-05-15",
+     "bis": "2026-05-15",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-05-15"
+     ],
+     "von": "2026-05-15",
+     "bis": "2026-05-15",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-05-25"
+     ],
+     "von": "2026-05-25",
+     "bis": "2026-05-25",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "daten": [
+      "2026-05-25"
+     ],
+     "von": "2026-05-25",
+     "bis": "2026-05-25",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-06-05",
+     "bis": "2026-10-25",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "von": "2026-06-05",
+     "bis": "2026-10-25",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-10-31",
+     "bis": "2026-11-01",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-06-13",
+     "bis": "2026-08-29",
+     "tage": [
+      6
+     ],
+     "zeiten": [
+      [
+       "08:30",
+       "20:00"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "laax",
+   "name": "Biketrails Flims Laax",
+   "ort": "Laax",
+   "kanton": "Graubünden",
+   "lat": 46.818,
+   "lon": 9.264,
+   "url": "https://www.laax.com/biken",
+   "quelle": "https://www.laax.com/en/opening-hours",
+   "stand": "2026-12-30",
+   "perioden": [],
+   "geschlossen": [
+    {
+     "von": "2026-11-28",
+     "bis": "2026-12-17"
+    },
+    {
+     "von": "2026-12-18",
+     "bis": "2027-03-29"
+    },
+    {
+     "von": "2027-03-30",
+     "bis": "2027-04-15"
+    }
+   ]
+  },
+  {
+   "id": "klosters",
+   "name": "Gotschna Freeride",
+   "ort": "Klosters",
+   "kanton": "Graubünden",
+   "lat": 46.869,
+   "lon": 9.8805,
+   "url": "https://www.davosklostersmountains.ch/en/mountains/summer/summer-activities/biking",
+   "quelle": "https://www.davosklostersmountains.ch/en/mountains/summer/live-info/current-operating-information?active=operationTimes",
+   "stand": "2026-12-30",
+   "hinweis": "Zeiten der Bergfahrt ab Klosters.",
+   "perioden": [
+    {
+     "von": "2027-06-12",
+     "bis": "2027-06-13",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:15",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-19",
+     "bis": "2027-09-05",
+     "zeiten": [
+      [
+       "08:15",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "von": "2027-09-11",
+     "bis": "2027-09-12",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:15",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "von": "2027-09-18",
+     "bis": "2027-09-19",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:15",
+       "16:30"
+      ]
+     ]
+    },
+    {
+     "von": "2027-09-25",
+     "bis": "2027-10-17",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "08:15",
+       "16:30"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "verbier",
+   "name": "Verbier Bikepark",
+   "ort": "Verbier",
+   "kanton": "Wallis",
+   "lat": 46.0945,
+   "lon": 7.2345,
+   "url": "https://verbierbikepark.ch/",
+   "quelle": "https://verbierbikepark.ch/horaires_fr.php",
+   "stand": "2026-12-30",
+   "hinweis": "Zeiten der Bahn Verbier–Ruinettes. Andere Sektoren sind kürzer offen.",
+   "perioden": [
+    {
+     "von": "2026-06-04",
+     "bis": "2026-06-07",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-06-13",
+     "bis": "2026-06-14",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-06-20",
+     "bis": "2026-06-26",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-06-27",
+     "bis": "2026-09-21",
+     "zeiten": [
+      [
+       "08:30",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-09-22",
+     "bis": "2026-10-25",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "crans-montana",
+   "name": "Crans-Montana Bikepark",
+   "ort": "Crans-Montana",
+   "kanton": "Wallis",
+   "lat": 46.3135,
+   "lon": 7.466,
+   "url": "https://www.mycma.ch/en-US/bikepark/",
+   "quelle": "https://www.mycma.ch/en-US/bikepark/",
+   "stand": "2026-12-30",
+   "hinweis": "Der Park veröffentlicht die Saison, aber keine Uhrzeiten zum Auslesen.",
+   "perioden": [
+    {
+     "von": "2026-06-13",
+     "bis": "2026-10-25"
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "bellwald",
+   "name": "Bikepark Bellwald",
+   "ort": "Bellwald",
+   "kanton": "Wallis",
+   "lat": 46.427,
+   "lon": 8.161,
+   "url": "https://www.bikeparkbellwald.com/",
+   "quelle": "https://www.bellwald.ch/en/destination/service-providers-businesses/mountain-lifts",
+   "stand": "2026-12-30",
+   "perioden": [
+    {
+     "von": "2027-05-06",
+     "bis": "2027-05-09",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-05-15",
+     "bis": "2027-05-17",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-05-22",
+     "bis": "2027-05-23",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-05-27",
+     "bis": "2027-05-30",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-05",
+     "bis": "2027-06-06",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-12",
+     "bis": "2027-06-13",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-19",
+     "bis": "2027-06-20",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-26",
+     "bis": "2027-08-15",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-06-26",
+     "bis": "2027-08-15",
+     "tage": [
+      5
+     ],
+     "zeiten": [
+      [
+       "09:00",
+       "19:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-08-16",
+     "bis": "2027-09-30",
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zeiten": [
+      [
+       "09:00",
+       "12:00"
+      ],
+      [
+       "13:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-08-16",
+     "bis": "2027-09-30",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2027-10-01",
+     "bis": "2027-10-24",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": [
+    {
+     "von": "2027-10-01",
+     "bis": "2027-10-03"
+    }
+   ]
+  },
+  {
+   "id": "st-luc",
+   "name": "Bikepark St-Luc",
+   "ort": "St-Luc",
+   "kanton": "Wallis",
+   "lat": 46.2224,
+   "lon": 7.5942,
+   "url": "https://www.valdanniviers.ch/en/G4527/bike-park-st-luc",
+   "quelle": "https://www.valais.ch/en/explore/activities/mountain-bike/bikeparks/bikepark-st-luc",
+   "stand": "2026-12-30",
+   "hinweis": "Bekannt sind nur die Monate der Saison, nicht die genauen Tage und Uhrzeiten.",
+   "perioden": [
+    {
+     "von": "2026-05-01",
+     "bis": "2026-10-31",
+     "ungefaehr": true
+    },
+    {
+     "von": "2027-05-01",
+     "bis": "2027-10-31",
+     "ungefaehr": true
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "dents-du-midi",
+   "name": "Bikepark Champéry – Les Crosets – Morgins",
+   "ort": "Champéry",
+   "kanton": "Wallis",
+   "lat": 46.179,
+   "lon": 6.873,
+   "url": "https://www.regiondentsdumidi.ch/en/recreation/bike/bikepark",
+   "quelle": "https://en.portesdusoleil.com/in-summer/our-5-bikeparks/bikepark-champery-les-crosets-morgins/",
+   "stand": "2026-12-30",
+   "hinweis": "Nicht alle Sektoren sind an jedem Tag offen. Uhrzeiten nennt die Seite nicht.",
+   "perioden": [
+    {
+     "von": "2026-05-14",
+     "bis": "2026-05-17"
+    },
+    {
+     "von": "2026-05-23",
+     "bis": "2026-05-25"
+    },
+    {
+     "von": "2026-05-30",
+     "bis": "2026-05-31"
+    },
+    {
+     "von": "2026-06-04",
+     "bis": "2026-06-07"
+    },
+    {
+     "von": "2026-06-13",
+     "bis": "2026-06-14"
+    },
+    {
+     "von": "2026-09-26",
+     "bis": "2026-10-04",
+     "tage": [
+      6,
+      0
+     ]
+    },
+    {
+     "von": "2026-10-10",
+     "bis": "2026-10-25"
+    },
+    {
+     "von": "2026-06-26",
+     "bis": "2026-08-30"
+    },
+    {
+     "von": "2026-09-05",
+     "bis": "2026-09-20",
+     "tage": [
+      6,
+      0
+     ]
+    },
+    {
+     "von": "2026-09-21",
+     "bis": "2026-09-21"
+    },
+    {
+     "von": "2026-09-26",
+     "bis": "2026-10-25",
+     "tage": [
+      6,
+      0
+     ]
+    },
+    {
+     "von": "2026-06-26",
+     "bis": "2026-08-30"
+    },
+    {
+     "von": "2026-07-01",
+     "bis": "2026-08-30"
+    },
+    {
+     "von": "2026-08-31",
+     "bis": "2026-09-21"
+    },
+    {
+     "von": "2026-09-26",
+     "bis": "2026-10-04",
+     "tage": [
+      6,
+      0
+     ]
+    },
+    {
+     "von": "2026-10-10",
+     "bis": "2026-10-25"
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "wiriehorn",
+   "name": "Bikepark Wiriehorn",
+   "ort": "Diemtigtal",
+   "kanton": "Bern",
+   "lat": 46.6121,
+   "lon": 7.5319,
+   "url": "https://www.wiriehorn.ch/bikepark",
+   "quelle": "https://www.interlaken.swiss/erlebnisse/poi/bikepark-wiriehorn",
+   "stand": "2026-12-30",
+   "perioden": [
+    {
+     "von": "2026-05-14",
+     "bis": "2026-06-28",
+     "tage": [
+      4,
+      5,
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-07-02",
+     "bis": "2026-10-11",
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    },
+    {
+     "von": "2026-10-17",
+     "bis": "2026-11-15",
+     "tage": [
+      6,
+      0
+     ],
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "oberried",
+   "name": "Swiss Bike Park",
+   "ort": "Oberried bei Köniz",
+   "kanton": "Bern",
+   "lat": 46.88,
+   "lon": 7.414,
+   "url": "https://www.swissbikepark.ch/",
+   "quelle": "https://www.swissbikepark.ch/",
+   "stand": "2026-12-30",
+   "hinweis": "Zusätzlich an zwei Sonn- oder Feiertagen pro Monat offen. An Feiertagen und bei Schnee bitte auf der Webseite prüfen.",
+   "perioden": [
+    {
+     "tage": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zeiten": [
+      [
+       "09:00",
+       "17:00"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "flumserberg",
+   "name": "BikerBerg Flumserberg",
+   "ort": "Flumserberg",
+   "kanton": "St. Gallen",
+   "lat": 47.0905,
+   "lon": 9.283,
+   "url": "https://www.flumserberg.ch/bikerberg",
+   "quelle": "https://www.flumserberg.ch/en/information/Operating-hours",
+   "stand": "2026-12-30",
+   "hinweis": "Zeiten der Bahn Prodalp-Express. Einzelne Bahnen machen unter der Woche Mittagspause.",
+   "perioden": [
+    {
+     "von": "2027-06-12",
+     "bis": "2027-10-24",
+     "zeiten": [
+      [
+       "08:15",
+       "16:45"
+      ]
+     ]
+    }
+   ],
+   "geschlossen": []
+  },
+  {
+   "id": "leysin",
+   "name": "Leysin Bikepark",
+   "ort": "Leysin",
+   "kanton": "Waadt",
+   "lat": 46.3455,
+   "lon": 7.019,
+   "url": "https://www.leysinpark.ch/",
+   "quelle": "https://www.leysinpark.ch/",
+   "stand": "2026-12-30",
+   "perioden": [],
+   "geschlossen": [
+    {
+     "von": "2026-11-30",
+     "bis": "2027-01-30"
+    }
+   ]
+  }
+ ]
+}
