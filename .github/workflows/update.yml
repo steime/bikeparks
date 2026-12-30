@@ -41,5 +41,9 @@ jobs:
       - name: Seite zusammenstellen
         run: mkdir _site && cp -r index.html style.css app.js status.js data vendor _site/
       - uses: actions/upload-pages-artifact@v5
+        with:
+          name: seite-${{ github.run_attempt }} # eigener Name, damit ein Neustart des Laufs klappt
       - uses: actions/deploy-pages@v5
         id: deploy
+        with:
+          artifact_name: seite-${{ github.run_attempt }}
