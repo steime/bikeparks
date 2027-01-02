@@ -1,5 +1,5 @@
 {
- "abgerufen": "2027-01-01",
+ "abgerufen": "2027-01-02",
  "parks": [
   {
    "id": "lenzerheide",
@@ -10,7 +10,7 @@
    "lon": 9.5565,
    "url": "https://www.bikekingdom.ch/de/Bikeparks/Bike-Kingdom-Park",
    "quelle": "https://www.bikekingdom.ch/de/Bergbahnen/Betriebszeiten",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [
     {
      "von": "2027-05-14",
@@ -128,7 +128,7 @@
    "lon": 9.5265,
    "url": "https://www.alpenbikepark.ch/",
    "quelle": "https://www.churbergbahnen.ch/de/Bergbahnen/Betriebszeiten-Tarife",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Je nach Schnee und Wetter öffnen die Trails später als die Bahn.",
    "perioden": [
     {
@@ -400,7 +400,7 @@
    "lon": 9.264,
    "url": "https://www.laax.com/biken",
    "quelle": "https://www.laax.com/en/opening-hours",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [],
    "geschlossen": [
     {
@@ -426,7 +426,7 @@
    "lon": 9.8805,
    "url": "https://www.davosklostersmountains.ch/en/mountains/summer/summer-activities/biking",
    "quelle": "https://www.davosklostersmountains.ch/en/mountains/summer/live-info/current-operating-information?active=operationTimes",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Bergfahrt ab Klosters.",
    "perioden": [
     {
@@ -507,7 +507,7 @@
    "lon": 7.2345,
    "url": "https://verbierbikepark.ch/",
    "quelle": "https://verbierbikepark.ch/horaires_fr.php",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Bahn Verbier–Ruinettes. Andere Sektoren sind kürzer offen.",
    "perioden": [
     {
@@ -572,7 +572,7 @@
    "lon": 7.466,
    "url": "https://www.mycma.ch/en-US/bikepark/",
    "quelle": "https://www.mycma.ch/en-US/bikepark/",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Der Park veröffentlicht die Saison, aber keine Uhrzeiten zum Auslesen.",
    "perioden": [
     {
@@ -591,7 +591,7 @@
    "lon": 8.161,
    "url": "https://www.bikeparkbellwald.com/",
    "quelle": "https://www.bellwald.ch/en/destination/service-providers-businesses/mountain-lifts",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [
     {
      "von": "2027-05-06",
@@ -748,7 +748,7 @@
    "lon": 7.5942,
    "url": "https://www.valdanniviers.ch/en/G4527/bike-park-st-luc",
    "quelle": "https://www.valais.ch/en/explore/activities/mountain-bike/bikeparks/bikepark-st-luc",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Bekannt sind nur die Monate der Saison, nicht die genauen Tage und Uhrzeiten.",
    "perioden": [
     {
@@ -773,7 +773,7 @@
    "lon": 6.873,
    "url": "https://www.regiondentsdumidi.ch/en/recreation/bike/bikepark",
    "quelle": "https://en.portesdusoleil.com/in-summer/our-5-bikeparks/bikepark-champery-les-crosets-morgins/",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Nicht alle Sektoren sind an jedem Tag offen. Uhrzeiten nennt die Seite nicht.",
    "perioden": [
     {
@@ -868,7 +868,7 @@
    "lon": 7.5319,
    "url": "https://www.wiriehorn.ch/bikepark",
    "quelle": "https://www.interlaken.swiss/erlebnisse/poi/bikepark-wiriehorn",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [
     {
      "von": "2026-05-14",
@@ -922,7 +922,7 @@
    "lon": 7.414,
    "url": "https://www.swissbikepark.ch/",
    "quelle": "https://www.swissbikepark.ch/",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zusätzlich an zwei Sonn- oder Feiertagen pro Monat offen. An Feiertagen und bei Schnee bitte auf der Webseite prüfen.",
    "perioden": [
     {
@@ -953,7 +953,7 @@
    "lon": 9.283,
    "url": "https://www.flumserberg.ch/bikerberg",
    "quelle": "https://www.flumserberg.ch/en/information/Operating-hours",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Bahn Prodalp-Express. Einzelne Bahnen machen unter der Woche Mittagspause.",
    "perioden": [
     {
@@ -978,7 +978,7 @@
    "lon": 7.019,
    "url": "https://www.leysinpark.ch/",
    "quelle": "https://www.leysinpark.ch/",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [],
    "geschlossen": [
     {
@@ -1000,7 +1000,7 @@
    "lon": 7.444,
    "url": "https://www.gurtenpark.ch/de-ch/freizeit/downhill-trail",
    "quelle": "https://www.gurtenpark.ch/en/leisure/mountainbike",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Hochfahren mit der Gurtenbahn. Sonntags von 11 bis 16 Uhr kann der Biketransport eingeschränkt sein.",
    "perioden": [
     {
@@ -1023,7 +1023,7 @@
    "lon": 7.2246,
    "url": "https://www.trailnet.ch/de/trails/biel-trail",
    "quelle": "https://www.trailnet.ch/de/trails/biel-trail",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Offen bei Tageslicht, angezeigt sind Sonnenauf- und -untergang. Hochfahren mit der Magglingenbahn, Fahrplan und Revisionen unter vb-tpb.ch. Kurzfristige Sperrungen erscheinen hier nicht.",
    "perioden": [
     {
@@ -1041,7 +1041,7 @@
    "lon": 7.509,
    "url": "https://www.seilbahn-weissenstein.ch/Biketrail.html",
    "quelle": "https://www.seilbahn-weissenstein.ch/index.html",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Der Trail ist nur während der Betriebszeiten der Seilbahn offen.",
    "gesperrt": true,
    "perioden": [
@@ -1128,7 +1128,7 @@
    "lon": 9.6597,
    "url": "https://www.bikekingdom.ch/en/Regions/Arosa/H%C3%B6rnli-Trail",
    "quelle": "https://www.bikekingdom.ch/de/Bergbahnen/Betriebszeiten",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Bahn Hörnli-Express.",
    "perioden": [
     {
@@ -1162,7 +1162,7 @@
    "lon": 9.8222,
    "url": "https://www.davosklostersmountains.ch/en/mountains/summer/summer-activities/biking",
    "quelle": "https://www.davosklostersmountains.ch/en/mountains/summer/live-info/current-operating-information?active=operationTimes",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Bergfahrt ab Davos.",
    "perioden": [
     {
@@ -1187,7 +1187,7 @@
    "lon": 7.5342,
    "url": "https://www.vercorin.ch/",
    "quelle": "https://www.valais.ch/en/explore/activities/mountain-bike/flowtrails/cret-du-midi-flowtrail",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Automatisch lesbar sind nur die Monate der Saison. Im Sommer 2026 fuhr die Bahn täglich von 9 bis 17 Uhr.",
    "perioden": [
     {
@@ -1251,7 +1251,7 @@
    "lon": 7.7517,
    "url": "https://www.matterhornparadise.ch/en/experience/biking/bike-trails",
    "quelle": "https://www.matterhornparadise.ch/en/information/downloads",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Standseilbahn Zermatt–Sunnegga. In der Vorsaison fährt sie nur an einzelnen Wochenenden.",
    "perioden": [
     {
@@ -1306,7 +1306,7 @@
    "lon": 7.8955,
    "url": "https://www.marbachegg.ch/de/sommer/bike",
    "quelle": "https://www.marbachegg.ch/de/bahnen/anlagen-sommer",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Gondelbahn. In der Nachsaison ist nur bei schönem Wetter offen, das wird am Vortag entschieden. Bei Nässe kann der Flowtrail zu sein.",
    "perioden": [
     {
@@ -1357,7 +1357,7 @@
    "lon": 8.6024,
    "url": "https://www.airolo.ch/en/summer-activities/MTB-mountainbike-itineraries-airolo.php",
    "quelle": "https://www.airolo.ch/en/faq_summer.php",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [
     {
      "von": "2026-06-20",
@@ -1381,12 +1381,12 @@
    "lon": 7.0384,
    "url": "https://www.moleson.ch/fr/bike/",
    "quelle": "https://www.moleson.ch/en/horaires/",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "perioden": [],
    "geschlossen": [
     {
-     "von": "2027-01-01",
-     "bis": "2027-01-04"
+     "von": "2027-01-02",
+     "bis": "2027-01-05"
     }
    ]
   },
@@ -1433,7 +1433,7 @@
    "lon": 9.5918,
    "url": "https://www.valsurses.ch/de/bergbahnen/savognin-bergbahnen-sommer/fahrplan",
    "quelle": "https://www.valsurses.ch/de/bergbahnen/savognin-bergbahnen-sommer/fahrplan",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Gondelbahn ab Savognin.",
    "perioden": [
     {
@@ -1618,7 +1618,7 @@
    "lon": 7.3949,
    "url": "https://www.anzere.ch/en/the-summer",
    "quelle": "https://www.anzere.ch/en/the-summer",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Offen nur bei passendem Wetter.",
    "perioden": [
     {
@@ -1677,7 +1677,7 @@
    "lon": 7.7654,
    "url": "https://www.bikepark-thunersee.ch/",
    "quelle": "https://www.bikepark-thunersee.ch/",
-   "stand": "2026-12-31",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Standseilbahn Beatenbucht–Beatenberg für den Heartbeat Trail. Die Trails sind das ganze Jahr offen, einzelne Abschnitte können gesperrt sein. Der Bike-Shuttle Thun–Goldiwil fährt nur an schönen Wochenenden.",
    "perioden": [
     {
@@ -1700,13 +1700,13 @@
    "lon": 7.1556,
    "url": "https://www.laberra.ch/fr/activites-details/berra-bike-park-2",
    "quelle": "https://www.laberra.ch/fr/ouverture-des-installations",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Der Park veröffentlicht keine Betriebszeiten zum Auslesen. Ob er offen ist, steht unter «Quelle».",
    "perioden": [],
    "geschlossen": [
     {
-     "von": "2027-01-01",
-     "bis": "2027-01-04"
+     "von": "2027-01-02",
+     "bis": "2027-01-05"
     }
    ]
   },
@@ -1745,7 +1745,7 @@
    "lon": 9.8193,
    "url": "https://www.mountains.ch/de/sommer",
    "quelle": "https://www.engadin.ch/en/guide/mountains-railways/operating-times-timetables/mountain-railways-operating-times-in-summer",
-   "stand": "2027-01-01",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Gondelbahn Celerina–Marguns. Andere Bahnen fahren etwas kürzer.",
    "perioden": [
     {
@@ -1790,7 +1790,7 @@
    "lon": 7.7778,
    "url": "https://www.valais.ch/en/explore/activities/mountain-bike/flowtrails/loichi-trail-lauchernalp",
    "quelle": "https://www.loetschental.ch/en/info-service/timetables-lauchernalp-bergbahnen-178",
-   "stand": "2026-12-31",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Luftseilbahn Wiler–Lauchernalp. Der Trail ist ungefähr von Mitte Juni bis Ende Oktober offen, je nach Schnee auch später.",
    "perioden": [
     {
@@ -1815,7 +1815,7 @@
    "lon": 7.6636,
    "url": "https://sunnbuel.ch/",
    "quelle": "https://sunnbuel.ch/",
-   "stand": "2026-12-31",
+   "stand": "2027-01-02",
    "hinweis": "Zeiten der Luftseilbahn. Ob der Trail trocken und offen ist, meldet die Bahn auf ihrer Webseite.",
    "perioden": [
     {
